@@ -1,0 +1,6 @@
+matplotlib>=3.6
+numpy>=1.24
+# 可选：Excel 导入/导出（未安装时自动降级为 CSV）
+openpyxl>=3.1
+# 可选：.xls 老格式导入（未安装时提示另存为 xlsx）
+# xlrd>=2.0

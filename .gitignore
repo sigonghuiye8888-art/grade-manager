@@ -1,0 +1,37 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments & packaging
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+*.spec
+
+# Runtime database, logs & local config
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.sqlite3
+logs/
+config.ini
+
+# Data privacy guard: block real grade sheets by default, allow fictional demo files
+data/*.xlsx
+data/*.xlsm
+data/*.xls
+data/*.csv
+!data/*demo*
+!data/*sample*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

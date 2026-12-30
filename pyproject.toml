@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grade-manager"
+version = "1.1.0"
+description = "多学科成绩管理与分析系统（Tkinter + SQLite + matplotlib）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["matplotlib>=3.6", "numpy>=1.24"]
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1"]
+dev = ["pytest>=7", "ruff>=0.4", "black>=24"]
+
+[project.scripts]
+grade-manager = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+packages = ["app", "app.ui"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+
+[tool.black]
+line-length = 100
