@@ -16,11 +16,11 @@
 
 | 成绩管理（Nordic Winter 主题） | 试卷质量诊断与三图联动 |
 | :---: | :---: |
-| ![成绩管理](docs/screenshots/manage.png) | ![数据分析](docs/screenshots/analysis.png) |
+| ![成绩管理](manage.png) | ![数据分析](analysis.png) |
 
 | 个人成绩单、GPA 排名与能力雷达图 | Tokyo Midnight 深色主题 |
 | :---: | :---: |
-| ![成绩单](docs/screenshots/report.png) | ![深色主题](docs/screenshots/dark.png) |
+| ![成绩单](report.png) | ![深色主题](dark.png) |
 
 ---
 
